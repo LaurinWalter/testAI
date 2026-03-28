@@ -1,0 +1,11 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+
+# Chroma Database
+chroma_db/
